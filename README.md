@@ -1,3 +1,34 @@
+# Christian Festa résumé site
+
+Live at https://cvfesta.github.io/resume. All content lives in `src/content/resume.json`; the site, the résumé pages (`/print`, `/print/full`, `/print/plain` and the contract versions) and the PDFs all read from it. Pushing to `main` deploys.
+
+## Tailored résumés
+
+A tailored résumé is `resume.json` plus a small override file for one job posting. The override can reorder or hide bullets, move skills to the front of their group, and swap in wording from `src/content/approved-wording.json`. It can't add anything new: every line still comes from `resume.json` or the approved list. The rules are in `src/content/tailor.ts`.
+
+```json
+{
+  "label": "a240 Example Co, Lead AI Platform Engineer",
+  "eyebrow": "an approved headline",
+  "experience": {
+    "pcg": { "order": ["pcg-multi-agent", "pcg-evals"], "hide": ["pcg-budget"] }
+  },
+  "skills": { "Engineering": ["TypeScript", "Node.js", "Python"] }
+}
+```
+
+Build the PDF (needs Playwright with Chromium: `npm i -g playwright && npx playwright install chromium`):
+
+```
+npm run tailor -- path/to/override.json [--page print|full|plain] [--contract] [--out file.pdf]
+```
+
+It saves `tailored/<override name>/Christian Festa - Resume.pdf`. An empty override (`{}`) gives the standard résumé. Overrides and PDFs name companies, so they stay out of this public repo (`tailored/` is gitignored); the job-search ledger keeps them with each application.
+
+Bullet and job `id`s in `resume.json` are what overrides point at. Reword a bullet's text freely, but never rename an existing id. If an override refers to an id, headline or skill that doesn't exist, or to wording that isn't approved, the build stops and lists every problem instead of making a PDF.
+
+---
+
 # React + TypeScript + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.

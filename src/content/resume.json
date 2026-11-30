@@ -142,7 +142,7 @@
     "projects": {
       "kicker": "03 — Apps",
       "title": "Also shipped.",
-      "intro": "Native iOS apps I designed, built, and shipped myself."
+      "intro": "Native iOS and macOS apps I designed, built, and shipped myself with Claude Code."
     }
   },
   "roles": [
@@ -159,7 +159,7 @@
         "Bedrock Guardrails",
         "AI-Assisted Architecture & Design",
         "Jira & Confluence Automation",
-        "Swift · TypeScript · Python",
+        "Swift, TypeScript, Python",
         "On-Device AI (iOS)"
       ]
     },
@@ -171,9 +171,9 @@
         "Full-Lifecycle DDI",
         "Secure GenAI on AWS Bedrock (RAG)",
         "Responsible AI Governance",
-        "AI Enablement (Copilot · Claude Code)",
+        "AI Enablement (Copilot, Claude Code)",
         "Data Migration & Integration",
-        "Agile · Scrum · PMP",
+        "Agile, Scrum, PMP",
         "Teams of 30+",
         "Client & Stakeholder Management"
       ]
@@ -196,35 +196,36 @@
   ],
   "experience": [
     {
+      "id": "pcg",
       "title": "Director of Software Engineering",
       "organization": "Public Consulting Group",
       "lead": "Accountable for the design, development, and delivery of AI-enabled platforms across multiple programs.",
       "bullets": [
-        { "text": "Set technical vision and architecture with senior leaders and customers, turning goals into a delivery roadmap." },
-        { "text": "Lead delivery of a $40M DDI program on AWS as prime contractor and the customer’s technical lead, with up to 30+ people across front-end, back-end, test, UX/UI design, and business analysis, including an offshore subcontractor development team." },
-        { "text": "Introduced an end-to-end AI delivery workflow across the full lifecycle: Claude Design for design, Claude Code to plan, architect, and build, Jira through the Atlassian MCP to track the work, and Claude in Chrome to test. It cut a planned 12 to 18 month modernization estimate to three months or less." },
-        { "text": "Shape the architecture of a secure multi-agent AI system on Amazon Bedrock AgentCore and Bedrock Guardrails, and write agents myself with Strands Agents." },
-        { "text": "Delivered secure RAG on Amazon Bedrock with citations, layered guardrails, and zero PII or IP exposure, cutting week-long document review to hours while analysts keep the final call." },
-        { "text": "Established evals for AI in production, writing Python: baseline question sets to compare foundation models (Claude, Amazon Nova, Grok), run manually and by an AI agent." },
-        { "text": "Delivered an internal monitoring console, writing Python, that brings together traces (CloudWatch, AgentCore observability), response times, and token usage to estimate cost." },
-        { "text": "Lead adoption and governance of AI coding agents: coding standards they must follow, adherence to Figma designs and the design system, and AI-powered pull request reviews with a person making the final call." },
-        { "text": "Define engineering standards for quality, testing, and CI/CD across teams, and hold teams accountable to delivery and quality metrics.", "fullOnly": true },
-        { "text": "Established the responsible-AI governance that lets teams move fast and stay compliant.", "fullOnly": true },
-        { "text": "Built the team: personally interviewed nearly all of its 30+ members using a technical exercise and code walkthrough I created, then set goals and mentored engineers and team leads." },
-        { "text": "Manage program budget and staffing, including scaling a 30+ team down to a small team as the program moved toward handoff, and take part in build-versus-buy decisions." },
-        { "text": "Lead a multi-tenant platform hosting a portfolio of products on shared infrastructure." }
+        { "id": "pcg-vision", "text": "Set technical vision and architecture with senior leaders and customers, turning goals into a delivery roadmap." },
+        { "id": "pcg-ddi-40m", "text": "Lead delivery of a $40M DDI program on AWS as prime contractor and the customer’s technical lead, with up to 30+ people across front-end, back-end, test, UX/UI design, and business analysis, including an offshore subcontractor development team." },
+        { "id": "pcg-claude-workflow", "text": "Introduced an end-to-end AI delivery workflow across the full lifecycle: Claude Design for design, Claude Code to plan, architect, and build, Jira through the Atlassian MCP to track the work, and Claude in Chrome to test. It cut a planned 12 to 18 month modernization estimate to three months or less." },
+        { "id": "pcg-multi-agent", "text": "Shape the architecture of a secure multi-agent AI system on Amazon Bedrock AgentCore and Bedrock Guardrails, and write agents myself with Strands Agents." },
+        { "id": "pcg-rag", "text": "Delivered secure RAG on Amazon Bedrock with citations, layered guardrails, and zero PII or IP exposure, cutting week-long document review to hours while analysts keep the final call." },
+        { "id": "pcg-evals", "text": "Established evals for AI in production, writing Python: baseline question sets to compare foundation models (Claude, Amazon Nova, Grok), run manually and by an AI agent." },
+        { "id": "pcg-monitoring", "text": "Delivered an internal monitoring console, writing Python, that brings together traces (CloudWatch, AgentCore observability), response times, and token usage to estimate cost." },
+        { "id": "pcg-coding-agents", "text": "Lead adoption and governance of AI coding agents: coding standards they must follow, adherence to Figma designs and the design system, and AI-powered pull request reviews with a person making the final call." },
+        { "id": "pcg-eng-standards", "text": "Define engineering standards for quality, testing, and CI/CD across teams, and hold teams accountable to delivery and quality metrics.", "fullOnly": true },
+        { "id": "pcg-rai-governance", "text": "Established the responsible-AI governance that lets teams move fast and stay compliant.", "fullOnly": true },
+        { "id": "pcg-team", "text": "Built the team: personally interviewed nearly all of its 30+ members using a technical exercise and code walkthrough I created, then set goals and mentored engineers and team leads." },
+        { "id": "pcg-budget", "text": "Manage program budget and staffing, including scaling a 30+ team down to a small team as the program moved toward handoff, and take part in build-versus-buy decisions." },
+        { "id": "pcg-multi-tenant", "text": "Lead a multi-tenant platform hosting a portfolio of products on shared infrastructure." }
       ],
       "date": "2022 - Present",
       "link": "",
       "engagementType": "Consultant → Employee",
       "badges": [
-        "Multi-Agent AI (Strands · AgentCore)",
+        "Multi-Agent AI (Strands, AgentCore)",
         "Generative AI & RAG Leadership",
         "Bedrock Guardrails",
-        "AI-Accelerated Engineering (Copilot · Claude Code · MCP)",
+        "AI-Accelerated Engineering (Copilot, Claude Code, MCP)",
         "Client-Facing DDI Delivery",
         "Multi-Tenant Platform Delivery",
-        "React · AppSync GraphQL",
+        "React, AppSync GraphQL",
         "AWS Bedrock Delivery",
         "Data Migration & Client Handoff",
         "Playwright & Accessibility Testing",
@@ -236,17 +237,18 @@
       ]
     },
     {
+      "id": "unisys-pm",
       "title": "Program Manager",
       "organization": "Unisys",
       "lead": "Program manager and hands-on design lead for a prime contractor on a $100M statewide modernization on Google Cloud.",
       "bullets": [
-        { "text": "Served as the primary technical contact for state stakeholders, aligning priorities and managing scope.", "fullOnly": true },
-        { "text": "Ran Joint Application Design (JAD) sessions with customer stakeholders, turning requirements into approved designs." },
-        { "text": "Owned the product backlog and release roadmap, sequencing functionality into phased releases based on priorities and dependencies." },
-        { "text": "Directed onshore and offshore teams across development, test, UX/UI design, and business analysis, about 25 people through their leads, coordinating handoffs across time zones." },
-        { "text": "Managed scope, schedule, and release planning to keep Agile delivery predictable." },
-        { "text": "Stayed hands-on in design while running the program, leading the move to Figma and building a design system that more than doubled design-team output with WCAG compliance built in." },
-        { "text": "Led the design and build of the public-facing citizen portal.", "fullOnly": true }
+        { "id": "unisys-pm-contact", "text": "Served as the primary technical contact for state stakeholders, aligning priorities and managing scope.", "fullOnly": true },
+        { "id": "unisys-pm-jad", "text": "Ran Joint Application Design (JAD) sessions with customer stakeholders, turning requirements into approved designs." },
+        { "id": "unisys-pm-backlog", "text": "Owned the product backlog and release roadmap, sequencing functionality into phased releases based on priorities and dependencies." },
+        { "id": "unisys-pm-teams", "text": "Directed onshore and offshore teams across development, test, UX/UI design, and business analysis, about 25 people through their leads, coordinating handoffs across time zones." },
+        { "id": "unisys-pm-scope", "text": "Managed scope, schedule, and release planning to keep Agile delivery predictable." },
+        { "id": "unisys-pm-design", "text": "Stayed hands-on in design while running the program, leading the move to Figma and building a design system that more than doubled design-team output with WCAG compliance built in." },
+        { "id": "unisys-pm-portal", "text": "Led the design and build of the public-facing citizen portal.", "fullOnly": true }
       ],
       "date": "2018 - 2022",
       "link": "",
@@ -264,12 +266,13 @@
       "corporateEngagementLabel": "Consulting engagement"
     },
     {
+      "id": "cwda",
       "title": "Technical Consultant",
       "organization": "County Welfare Directors Association of California",
       "lead": "Independent design authority for California’s statewide health-exchange and county welfare integrations.",
       "bullets": [
-        { "text": "Served as the approval gate for every design: reviewed each one in joint design sessions with the customer, and nothing moved into development without my sign-off." },
-        { "text": "Reported risks and findings to executive and technical stakeholders as a trusted advisor.", "fullOnly": true }
+        { "id": "cwda-approval", "text": "Served as the approval gate for every design: reviewed each one in joint design sessions with the customer, and nothing moved into development without my sign-off." },
+        { "id": "cwda-risks", "text": "Reported risks and findings to executive and technical stakeholders as a trusted advisor.", "fullOnly": true }
       ],
       "date": "2016 - 2018",
       "link": "",
@@ -285,14 +288,15 @@
       "corporateEngagementLabel": "Consulting engagement"
     },
     {
+      "id": "unisys-tc",
       "title": "Technical Consultant, Development & Integration",
       "organization": "Unisys",
       "lead": "Rose from test lead to test manager and implementation lead on mission-critical systems, managing teams of up to 25.",
       "bullets": [
-        { "text": "Helped write proposals that won $100M+ in work, including the statewide modernization I later returned to deliver." },
-        { "text": "Moved from test lead into development on New York’s criminal history system of record, building its automated regression suites." },
-        { "text": "Became test manager on California’s largest county welfare system and led implementation of its Affordable Care Act changes." },
-        { "text": "Built internal tools that cut daily tasks from hours to minutes." }
+        { "id": "unisys-tc-proposals", "text": "Helped write proposals that won $100M+ in work, including the statewide modernization I later returned to deliver." },
+        { "id": "unisys-tc-ny", "text": "Moved from test lead into development on New York’s criminal history system of record, building its automated regression suites." },
+        { "id": "unisys-tc-ca", "text": "Became test manager on California’s largest county welfare system and led implementation of its Affordable Care Act changes." },
+        { "id": "unisys-tc-tools", "text": "Built internal tools that cut daily tasks from hours to minutes." }
       ],
       "date": "2009 - 2016",
       "link": "",
@@ -339,21 +343,21 @@
     {
       "name": "Ghosty Privacy",
       "tagline": "Stop trackers in every app",
-      "description": "A privacy firewall that lives on your phone. Ghosty stops the trackers, analytics, and telemetry your apps send in the background, across every app on the device, not just the browser. See what your apps look up, switch whole categories off with one tap, and pause it whenever you like. No account, no server: what Ghosty sees stays on your phone.",
-      "category": "iOS App · Privacy & Security",
+      "description": "A privacy firewall for your iPhone and Mac. Ghosty stops the trackers, analytics, and telemetry your apps send in the background, across every app on the device, not just the browser. No account, no server: what Ghosty sees stays on your device.",
+      "category": "iOS & macOS App | Privacy & Security",
       "meta": "Live",
       "available": true,
       "link": "https://apps.apple.com/us/app/ghosty-privacy/id6746877305",
       "icon": "ghosty",
       "shot": "ghosty-home",
       "brandColor": "#00c805",
-      "note": "Free · Premium · Family"
+      "note": "Free, Premium, Family"
     },
     {
       "name": "Walkout Intros",
       "tagline": "Custom walkup songs & intros",
-      "description": "Pro-quality walkout intros for sports teams. Build a roster, pair each player with one of five AI announcer voices and a song cued to the drop, then run game day with one tap. Eleven sports, Apple Music or your own library.",
-      "category": "iOS App · Sports",
+      "description": "Pro-quality walkout intros for sports teams. Build a roster, pair each player with one of five AI announcer voices and a song cued to the drop, then run game day with one tap.",
+      "category": "iOS App | Sports",
       "meta": "Live",
       "available": true,
       "link": "https://apps.apple.com/us/app/walkout-intros/id6761736614",
@@ -361,14 +365,14 @@
       "glyph": "bi-megaphone-fill",
       "shot": "walkout-stage-live",
       "brandColor": "#fb923c",
-      "note": "Free · Pro subscription"
+      "note": "Free, Pro subscription"
     },
     {
       "name": "Aloha Fitness",
       "tagline": "",
       "description": "",
       "teaser": "Something good is cooking.",
-      "category": "iOS App · Health & Fitness",
+      "category": "iOS App | Health & Fitness",
       "meta": "Coming soon",
       "available": false,
       "link": "",

@@ -70,6 +70,9 @@ export interface Role {
 }
 
 export interface Experience {
+    /** Stable key that tailored résumés use to refer to this job. Never
+     *  rename an id once it exists: saved overrides point at it. */
+    id: string;
     title: string;
     organization: string;
     /** One-line opener, shared by the site and every resume. */
@@ -79,12 +82,21 @@ export interface Experience {
     engagementType: string;
     /** In display order. Shown on the site and every resume, except that
      *  `fullOnly` bullets are left off the condensed and plain resumes. */
-    bullets: { text: string; fullOnly?: boolean }[];
+    bullets: Bullet[];
     /** Engagement label on the main resumes and the site in place of
      *  `engagementType`; "" hides it. The contract resumes always show
      *  `engagementType`. */
     corporateEngagementLabel?: string;
     badges?: string[];
+}
+
+/** One résumé bullet. `id` is a stable key that tailored résumés use to
+ *  reorder, hide or reword it (see src/content/tailor.ts); reword `text`
+ *  freely, but never rename an id once it exists. */
+export interface Bullet {
+    id: string;
+    text: string;
+    fullOnly?: boolean;
 }
 
 export interface Education {

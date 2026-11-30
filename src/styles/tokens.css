@@ -1,7 +1,9 @@
 /* tokens.css — design tokens for the cinematic site (Neon Lime / Black).
  * Single source of truth for the palette — retune the whole theme here. */
 
-@import url('https://fonts.googleapis.com/css2?family=Alfa+Slab+One&display=swap');
+/* Self-hosted (OFL) so the font also loads where Google Fonts can't be reached,
+ * e.g. when scripts/tailor.mjs prints a résumé from a sandbox. */
+@import '@fontsource/alfa-slab-one/400.css';
 
 :root {
     /* ── surfaces (near-black, faint green tint, subtle tonal steps) ── */

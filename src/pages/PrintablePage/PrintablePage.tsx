@@ -54,14 +54,14 @@ const PrintablePage: React.FC<PrintablePageProps> = ({ audience }) => {
                         <p className="pp-role">{hero.eyebrow}</p>
                         <p className="pp-contact-line">
                             {contact.location}
-                            <span className="pp-sep" aria-hidden="true">·</span>
+                            <span className="pp-sep" aria-hidden="true">|</span>
                             {contact.email}
-                            <span className="pp-sep" aria-hidden="true">·</span>
+                            <span className="pp-sep" aria-hidden="true">|</span>
                             {contact.phone}
                         </p>
                         <p className="pp-contact-line">
                             <a href={`https://www.${contact.linkedin}`}>{contact.linkedin}</a>
-                            <span className="pp-sep" aria-hidden="true">·</span>
+                            <span className="pp-sep" aria-hidden="true">|</span>
                             <a href={`https://${contact.website}`}>{contact.website}</a>
                         </p>
                         {!corporate && <p className="pp-availability">{contact.availability}</p>}
@@ -139,7 +139,7 @@ const PrintablePage: React.FC<PrintablePageProps> = ({ audience }) => {
                         <div className="pp-entry" key={edu.title}>
                             <h3 className="pp-entry-title">{edu.title}</h3>
                             <p className="pp-entry-org">
-                                <span>{edu.institution} · {edu.date}</span>
+                                <span>{edu.institution} | {edu.date}</span>
                                 {edu.location && <span className="pp-entry-place">{edu.location}</span>}
                             </p>
                         </div>

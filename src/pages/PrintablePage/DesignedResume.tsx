@@ -16,7 +16,7 @@ import './designed.css';
 /** Each hat carries the skill groups it uses, so the hats are the skills section. */
 const HAT_SKILLS: Record<string, string[]> = {
     'AI Engineering': ['AI & Cloud', 'Engineering'],
-    'Engineering Leadership': ['Delivery', 'Domain'],
+    'Delivery & Leadership': ['Delivery', 'Industries'],
     'UX & Design Systems': ['Design'],
 };
 
@@ -86,11 +86,11 @@ const DesignedResume: React.FC<DesignedResumeProps> = ({ audience, full = false 
                         <h1 className="dr-name">{hero.title}</h1>
                         <p className="dr-eyebrow">{hero.eyebrow}</p>
                         <p className="dr-contact">
-                            {contact.location} · {contact.email} · {contact.phone}
+                            {contact.location} | {contact.email} | {contact.phone}
                         </p>
                         <p className="dr-contact">
                             <a href={`https://www.${contact.linkedin}`}>{contact.linkedin}</a>
-                            {' · '}
+                            {' | '}
                             <a href={`https://${contact.website}`}>{contact.website}</a>
                         </p>
                         {!corporate && <p className="dr-contact dr-availability">{contact.availability}</p>}
@@ -124,7 +124,7 @@ const DesignedResume: React.FC<DesignedResumeProps> = ({ audience, full = false 
                                     <div className="dr-job-card">
                                         <h3 className="dr-job-title">{exp.title}</h3>
                                         <p className="dr-job-org">
-                                            <span>{exp.organization} · {exp.date}</span>
+                                            <span>{exp.organization} | {exp.date}</span>
                                             {label && label !== 'Employee' && <span className="dr-chip">{label}</span>}
                                         </p>
                                         <p className="dr-job-lead">{exp.lead}</p>
@@ -135,7 +135,7 @@ const DesignedResume: React.FC<DesignedResumeProps> = ({ audience, full = false 
                                             <p className="dr-chips">
                                                 {exp.badges
                                                     .filter((badge) => corporate ? !/corp-to-corp/i.test(badge) : true)
-                                                    .join(' · ')}
+                                                    .join(' | ')}
                                             </p>
                                         )}
                                     </div>
@@ -159,7 +159,7 @@ const DesignedResume: React.FC<DesignedResumeProps> = ({ audience, full = false 
                                             <strong>{group.category}:</strong> {group.items.join(', ')}
                                         </p>
                                     ))}
-                                {full && <p className="dr-chips">{role.badges.join(' · ')}</p>}
+                                {full && <p className="dr-chips">{role.badges.join(' | ')}</p>}
                             </div>
                         </section>
                     ))}
@@ -193,7 +193,7 @@ const DesignedResume: React.FC<DesignedResumeProps> = ({ audience, full = false 
                             <section key={edu.title}>
                                 <div className="dr-edu-logo">{credentialLogo[edu.icon]}</div>
                                 <h3>{edu.title}</h3>
-                                <p>{edu.institution} · {edu.date}</p>
+                                <p>{edu.institution} | {edu.date}</p>
                                 {full && edu.description && <p className="dr-edu-text">{edu.description}</p>}
                             </section>
                         ))}
@@ -205,7 +205,7 @@ const DesignedResume: React.FC<DesignedResumeProps> = ({ audience, full = false 
                     <span>Interested? Let's talk.</span>
                     <span className="dr-strip-url">
                         <a href={`mailto:${contact.email}`}>{contact.email}</a>
-                        {' · '}
+                        {' | '}
                         <a href={`tel:+1${contact.phone.replace(/\D/g, '')}`}>{contact.phone}</a>
                     </span>
                 </div>

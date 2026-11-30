@@ -1,5 +1,56 @@
 {
-  "eyebrow": [],
-  "summary": [],
-  "bullets": {}
+  "eyebrow": [
+    "Applied AI Architect and AI Platform Lead"
+  ],
+  "summarySentences": {
+    "ai-platforms-aws": "I architect and lead production AI platforms on AWS.",
+    "agentcore-hands-on": "Today I’m architecting a secure multi-agent system on Amazon Bedrock AgentCore, writing AI agents myself in Python with Strands Agents and connecting tools through MCP.",
+    "evals-observability": "I set up the LLM evaluations and observability that run it in production, with layered guardrails and token-usage tracking to estimate cost.",
+    "teams-hands-on-languages": "I’ve led and mentored engineering teams of 30+, and I’m hands-on in Python, TypeScript and Node.js.",
+    "customer-facing-years": "I’ve been customer facing for {YEARS} years, and I translate between executives and engineers.",
+    "secure-rag": "I’ve delivered secure RAG on Amazon Bedrock with citations and zero PII or IP exposure, cutting week-long document review to hours.",
+    "delivery-40m": "I lead delivery of a $40M program on AWS as the customer’s technical lead, with teams of up to 30+.",
+    "own-apps": "On my own, I’ve designed, built and shipped iOS and macOS apps with Claude Code.",
+    "std-customer-facing": "I’ve been customer facing for almost my whole career.",
+    "std-discovery": "I work directly with customers to turn their ideas into working software: I run discovery with stakeholders, shape the scope and architecture, lead the teams that build it, and stay accountable for the outcome after go-live.",
+    "std-mission-critical": "For {YEARS} years I’ve delivered mission-critical systems where privacy, security, and compliance can’t be an afterthought.",
+    "std-claude-lifecycle": "I use Claude across the full software lifecycle.",
+    "std-claude-steps": "I start in Claude Design, use Claude Code to plan and architect each change, whether it’s a new feature or a fix, then kick off the build in Claude Code.",
+    "std-jira-chrome": "We track everything in Jira through the Atlassian MCP, and I test what ships with Claude in Chrome.",
+    "std-modernization": "On one modernization, that workflow cut a planned 12 to 18 month estimate to three months or less.",
+    "std-agentcore-team": "Today my team is building a secure multi-agent system on Amazon Bedrock AgentCore, and I write agents myself with Strands Agents.",
+    "std-translate": "I translate between executives and engineers, set the standards that make AI adoption stick, and stay hands-on: I make the technical calls and review the work myself."
+  },
+  "bullets": {},
+  "phrasing": {
+    "LLM Evals": [
+      "LLM Evaluations",
+      "LLM Evaluation"
+    ],
+    "Amazon Bedrock": [
+      "AWS Bedrock"
+    ],
+    "Foundation Models": [
+      "LLMs",
+      "Large Language Models (LLMs)"
+    ],
+    "Multi-Agent Systems": [
+      "Multi-Agent Systems and Agent Orchestration",
+      "AI Agents and Multi-Agent Orchestration"
+    ],
+    "MCP (incl. Atlassian MCP)": [
+      "Model Context Protocol (MCP)"
+    ],
+    "AI Observability": [
+      "LLM Observability"
+    ],
+    "Responsible AI Governance": [
+      "AI Governance",
+      "Responsible AI"
+    ],
+    "REST APIs": [
+      "REST APIs and API Integrations"
+    ]
+  },
+  "skills": {}
 }

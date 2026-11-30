@@ -7,11 +7,16 @@
  * Defaults: the condensed designed résumé (/print) for the corporate audience,
  * saved to tailored/<override name>/Christian Festa - Resume.pdf.
  *
+ * If the override lists the posting's `keywords`, it also writes
+ * keyword-report.json next to the PDF: which terms the résumé covers, and
+ * which appear in the headline and summary (the part recruiters read first).
+ * See docs/TAILORING.md for why.
+ *
  * Needs Playwright with Chromium. If it isn't installed:
  *   npm i -g playwright && npx playwright install chromium
  */
 import { spawnSync } from 'node:child_process';
-import { createReadStream, existsSync, mkdirSync, mkdtempSync, rmSync, statSync } from 'node:fs';
+import { createReadStream, existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, statSync, writeFileSync } from 'node:fs';
 import { createServer } from 'node:http';
 import { createRequire } from 'node:module';
 import { tmpdir } from 'node:os';
@@ -98,6 +103,22 @@ try {
     mkdirSync(path.dirname(outFile), { recursive: true });
     await page.pdf({ path: outFile, printBackground: true, preferCSSPageSize: true });
     console.log(`Saved ${path.relative(process.cwd(), outFile)} (${route})`);
+
+    const keywords = JSON.parse(readFileSync(overrideFile, 'utf-8')).keywords ?? [];
+    if (keywords.length) {
+        const { all, top } = await page.evaluate(() => ({
+            all: document.body.innerText,
+            top: [...document.querySelectorAll('.dr-band, .dr-summary, .pp-head-main, .pp-summary')]
+                .map((element) => element.innerText).join('\n'),
+        }));
+        const has = (text, term) => text.toLowerCase().includes(term.toLowerCase());
+        const rows = keywords.map((term) => ({ term, inResume: has(all, term), inTop: has(top, term) }));
+        const covered = rows.filter((row) => row.inResume).length;
+        const report = { route, covered, total: rows.length, inTop: rows.filter((row) => row.inTop).length, rows };
+        writeFileSync(path.join(path.dirname(outFile), 'keyword-report.json'), `${JSON.stringify(report, null, 2)}\n`);
+        console.log(`Keywords: ${covered}/${rows.length} in the résumé, ${report.inTop} in the headline and summary.`);
+        for (const row of rows) console.log(`  ${row.inTop ? 'top ' : row.inResume ? 'body' : '--  '}  ${row.term}`);
+    }
 } finally {
     await browser.close();
     server.close();

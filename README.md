@@ -4,12 +4,15 @@ Live at https://cvfesta.github.io/resume. All content lives in `src/content/resu
 
 ## Tailored résumés
 
-A tailored résumé is `resume.json` plus a small override file for one job posting. The override can reorder or hide bullets, move skills to the front of their group, and swap in wording from `src/content/approved-wording.json`. It can't add anything new: every line still comes from `resume.json` or the approved list. The rules are in `src/content/tailor.ts`.
+A tailored résumé is `resume.json` plus a small override file for one job posting. The override can set an approved headline, build the summary from an approved sentence bank, swap phrases for the posting's wording, add confirmed skills, and reorder or hide bullets. Everything new it uses comes from `src/content/approved-wording.json`. It can't add anything new: every line still comes from `resume.json` or the approved list. The research behind it and the step-by-step process for each posting are in [docs/TAILORING.md](docs/TAILORING.md); the rules are enforced in `src/content/tailor.ts`.
 
 ```json
 {
   "label": "a240 Example Co, Lead AI Platform Engineer",
-  "eyebrow": "an approved headline",
+  "keywords": ["AI platform", "AWS Bedrock", "LLM evaluations", "TypeScript"],
+  "eyebrow": "Applied AI Architect and AI Platform Lead",
+  "summary": [["ai-platforms-aws", "agentcore-hands-on", "evals-observability"]],
+  "phrasing": { "Amazon Bedrock": "AWS Bedrock", "LLM Evals": "LLM Evaluations" },
   "experience": {
     "pcg": { "order": ["pcg-multi-agent", "pcg-evals"], "hide": ["pcg-budget"] }
   },

@@ -1,7 +1,7 @@
 {
   "hero": {
     "title": "Christian Festa",
-    "eyebrow": "Hands-on AI Engineer & Engineering Leader",
+    "eyebrow": "Applied AI Architect and Delivery Lead",
     "statLabel": "years consulting & delivering",
     "proofWall": [
       {
@@ -30,7 +30,7 @@
         "visual": "apps"
       }
     ],
-    "summary": "I work directly with customers to turn their ideas into working software, leading the teams that take it from first prototype through production. I run discovery with stakeholders, shape the scope and architecture, and stay accountable for the outcome after go-live. For {YEARS} years I've delivered mission-critical systems in government, healthcare, and criminal justice, where privacy, security, and compliance can't be an afterthought.\n\nOn AI work, my teams and I evaluate foundation models (LLMs) against the real use case, build RAG on the customer's own data, and create agents with the right prompts, tools, and guardrails. I translate between executives and engineers, and I set the standards and playbooks that make AI adoption stick. I'm a hands-on leader: I make the technical calls, review the work myself, and step in when the team needs it.",
+    "summary": "I’ve been customer facing for almost my whole career. I work directly with customers to turn their ideas into working software: I run discovery with stakeholders, shape the scope and architecture, lead the teams that build it, and stay accountable for the outcome after go-live. For {YEARS} years I’ve delivered mission-critical systems where privacy, security, and compliance can’t be an afterthought.\n\nI use Claude across the full software lifecycle. I start in Claude Design, use Claude Code to plan and architect each change, whether it’s a new feature or a fix, then kick off the build in Claude Code. We track everything in Jira through the Atlassian MCP, and I test what ships with Claude in Chrome. On one modernization, that workflow cut a planned 12 to 18 month estimate to three months or less. Today my team is building a secure multi-agent system on Amazon Bedrock AgentCore, and I write agents myself with Strands Agents. I translate between executives and engineers, set the standards that make AI adoption stick, and stay hands-on: I make the technical calls and review the work myself.",
     "summaryLabel": "Who I am"
   },
   "contact": {
@@ -46,8 +46,11 @@
     {
       "category": "AI & Cloud",
       "items": [
-        "Claude Code",
-        "MCP",
+        "Amazon Bedrock AgentCore",
+        "Strands Agents",
+        "Multi-Agent Systems",
+        "Claude (Claude Code, Claude Design, Claude in Chrome)",
+        "MCP (incl. Atlassian MCP)",
         "Foundation Models (Claude, Amazon Nova, Grok)",
         "Model Testing & Selection",
         "Prompt Engineering",
@@ -55,9 +58,7 @@
         "LLM Evals",
         "AI Observability (CloudWatch Traces, AgentCore Observability)",
         "Vector Databases (pgvector)",
-        "Strands Agents",
-        "Amazon Bedrock (AgentCore, Guardrails)",
-        "Multi-Agent Systems",
+        "Amazon Bedrock Guardrails",
         "RAG",
         "PII Redaction",
         "Responsible AI Governance",
@@ -71,6 +72,7 @@
       "category": "Engineering",
       "items": [
         "React",
+        "Next.js",
         "TypeScript",
         "Node.js",
         "Python",
@@ -90,6 +92,7 @@
     {
       "category": "Delivery",
       "items": [
+        "Customer Discovery & Solution Design",
         "Full-Lifecycle DDI",
         "Agile/Scrum",
         "IV&V",
@@ -98,7 +101,8 @@
         "Jira & Confluence",
         "Offshore Team Management",
         "Build-vs-Buy Decisions",
-        "Technical Hiring"
+        "Technical Hiring",
+        "RFP & Proposal Support"
       ]
     },
     {
@@ -112,15 +116,13 @@
       ]
     },
     {
-      "category": "Domain",
+      "category": "Industries",
       "items": [
-        "State & County Government Modernization",
-        "Integrated Eligibility & Welfare Systems",
-        "Medicaid & ACA Integration",
-        "Criminal Justice Systems",
-        "Grants Management",
-        "Prime/Subcontractor Delivery",
-        "RFP & Proposal Support"
+        "Government Modernization",
+        "Eligibility & Welfare Systems",
+        "Medicaid & ACA",
+        "Criminal Justice",
+        "Grants Management"
       ]
     }
   ],
@@ -162,7 +164,7 @@
       ]
     },
     {
-      "title": "Engineering Leadership",
+      "title": "Delivery & Leadership",
       "level": "Executive",
       "subTitle": "I lead onshore and offshore teams through the entire delivery, from customer discovery to production, and I’m accountable for scope, quality, schedule, and budget. As the customer’s technical lead, I bring AI into how teams build, with the governance that security and compliance require.",
       "badges": [
@@ -200,8 +202,9 @@
       "bullets": [
         { "text": "Set technical vision and architecture with senior leaders and customers, turning goals into a delivery roadmap." },
         { "text": "Lead delivery of a $40M DDI program on AWS as prime contractor and the customer’s technical lead, with up to 30+ people across front-end, back-end, test, UX/UI design, and business analysis, including an offshore subcontractor development team." },
-        { "text": "Direct secure generative AI delivery: RAG on Amazon Bedrock and a pgvector database, with layered guardrails and zero PII or IP exposure, cutting week-long work to hours." },
-        { "text": "Shape the architecture and contribute hands-on to a secure multi-agent AI system on Strands Agents, Amazon Bedrock AgentCore, and Guardrails." },
+        { "text": "Introduced an end-to-end AI delivery workflow across the full lifecycle: Claude Design for design, Claude Code to plan, architect, and build, Jira through the Atlassian MCP to track the work, and Claude in Chrome to test. It cut a planned 12 to 18 month modernization estimate to three months or less." },
+        { "text": "Shape the architecture of a secure multi-agent AI system on Amazon Bedrock AgentCore and Bedrock Guardrails, and write agents myself with Strands Agents." },
+        { "text": "Delivered secure RAG on Amazon Bedrock with citations, layered guardrails, and zero PII or IP exposure, cutting week-long document review to hours while analysts keep the final call." },
         { "text": "Established evals for AI in production, writing Python: baseline question sets to compare foundation models (Claude, Amazon Nova, Grok), run manually and by an AI agent." },
         { "text": "Delivered an internal monitoring console, writing Python, that brings together traces (CloudWatch, AgentCore observability), response times, and token usage to estimate cost." },
         { "text": "Lead adoption and governance of AI coding agents: coding standards they must follow, adherence to Figma designs and the design system, and AI-powered pull request reviews with a person making the final call." },
@@ -238,7 +241,7 @@
       "lead": "Program manager and hands-on design lead for a prime contractor on a $100M statewide modernization on Google Cloud.",
       "bullets": [
         { "text": "Served as the primary technical contact for state stakeholders, aligning priorities and managing scope.", "fullOnly": true },
-        { "text": "Ran Joint Application Design (JAD) sessions with state stakeholders, turning requirements into approved designs." },
+        { "text": "Ran Joint Application Design (JAD) sessions with customer stakeholders, turning requirements into approved designs." },
         { "text": "Owned the product backlog and release roadmap, sequencing functionality into phased releases based on priorities and dependencies." },
         { "text": "Directed onshore and offshore teams across development, test, UX/UI design, and business analysis, about 25 people through their leads, coordinating handoffs across time zones." },
         { "text": "Managed scope, schedule, and release planning to keep Agile delivery predictable." },
@@ -265,7 +268,7 @@
       "organization": "County Welfare Directors Association of California",
       "lead": "Independent design authority for California’s statewide health-exchange and county welfare integrations.",
       "bullets": [
-        { "text": "Served as the approval gate for every design: reviewed each one in joint design sessions, and nothing moved into development without my sign-off." },
+        { "text": "Served as the approval gate for every design: reviewed each one in joint design sessions with the customer, and nothing moved into development without my sign-off." },
         { "text": "Reported risks and findings to executive and technical stakeholders as a trusted advisor.", "fullOnly": true }
       ],
       "date": "2016 - 2018",
@@ -284,12 +287,12 @@
     {
       "title": "Technical Consultant, Development & Integration",
       "organization": "Unisys",
-      "lead": "Rose from test lead to test manager and implementation lead on mission-critical government systems, managing teams of up to 25.",
+      "lead": "Rose from test lead to test manager and implementation lead on mission-critical systems, managing teams of up to 25.",
       "bullets": [
+        { "text": "Helped write proposals that won $100M+ in work, including the statewide modernization I later returned to deliver." },
         { "text": "Moved from test lead into development on New York’s criminal history system of record, building its automated regression suites." },
         { "text": "Became test manager on California’s largest county welfare system and led implementation of its Affordable Care Act changes." },
-        { "text": "Built internal tools that cut daily tasks from hours to minutes." },
-        { "text": "Helped write proposals that won $100M+ in work, including the statewide modernization I later returned to deliver." }
+        { "text": "Built internal tools that cut daily tasks from hours to minutes." }
       ],
       "date": "2009 - 2016",
       "link": "",

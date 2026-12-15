@@ -15,7 +15,7 @@ import './designed.css';
 
 /** Each hat carries the skill groups it uses, so the hats are the skills section. */
 const HAT_SKILLS: Record<string, string[]> = {
-    'AI Engineering': ['AI & Cloud', 'Engineering'],
+    'AI Engineering': ['Generative AI Strategy', 'AI Agents', 'AI in Production', 'AI Across the SDLC', 'Engineering'],
     'Delivery & Leadership': ['Delivery', 'Industries'],
     'UX & Design Systems': ['Design'],
 };

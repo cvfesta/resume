@@ -35,6 +35,8 @@ What a tailored résumé changes, in order of impact:
 
 What never changes: facts, numbers, dates, titles held, employers, education, or anything not in `resume.json` or `approved-wording.json`. The build refuses an override that breaks these rules and lists every problem.
 
+Lead with AI (decided December 15, 2026): the AI bullets come first in the current job, and the summary opens by saying the work is hands-on. Leave model version numbers off, because they date quickly. Don't claim PII redaction.
+
 Writing style for anything new: plain sentences, no em dashes, no "·" separators, every sentence earns its place. Don't overstate: Christian's team built most of the work at his current job; he led it, and he writes the agent code himself.
 
 ## For each posting

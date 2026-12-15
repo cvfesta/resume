@@ -11,8 +11,8 @@ A tailored résumé is `resume.json` plus a small override file for one job post
   "label": "a240 Example Co, Lead AI Platform Engineer",
   "keywords": ["AI platform", "AWS Bedrock", "LLM evaluations", "TypeScript"],
   "eyebrow": "Applied AI Architect and AI Platform Lead",
-  "summary": [["ai-platforms-aws", "agentcore-hands-on", "evals-observability"]],
-  "phrasing": { "Amazon Bedrock": "AWS Bedrock", "LLM Evals": "LLM Evaluations" },
+  "summary": [["hands-on-architect", "agentcore-hands-on", "evals-observability"]],
+  "phrasing": { "Amazon Bedrock": "AWS Bedrock" },
   "experience": {
     "pcg": { "order": ["pcg-multi-agent", "pcg-evals"], "hide": ["pcg-budget"] }
   },

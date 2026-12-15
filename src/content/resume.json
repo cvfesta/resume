@@ -30,7 +30,7 @@
         "visual": "apps"
       }
     ],
-    "summary": "I’ve been customer facing for almost my whole career. I work directly with customers to turn their ideas into working software: I run discovery with stakeholders, shape the scope and architecture, lead the teams that build it, and stay accountable for the outcome after go-live. For {YEARS} years I’ve delivered mission-critical systems where privacy, security, and compliance can’t be an afterthought.\n\nI use Claude across the full software lifecycle. I start in Claude Design, use Claude Code to plan and architect each change, whether it’s a new feature or a fix, then kick off the build in Claude Code. We track everything in Jira through the Atlassian MCP, and I test what ships with Claude in Chrome. On one modernization, that workflow cut a planned 12 to 18 month estimate to three months or less. Today my team is building a secure multi-agent system on Amazon Bedrock AgentCore, and I write agents myself with Strands Agents. I translate between executives and engineers, set the standards that make AI adoption stick, and stay hands-on: I make the technical calls and review the work myself.",
+    "summary": "I’m a hands-on AI architect who builds as well as leads. I architect production AI platforms on AWS, prototype in Python, and build with Claude Code every day, and I’ve led engineering teams of 30+. For {YEARS} years I’ve worked directly with customers to turn their ideas into working software, and stayed accountable for the outcome after go-live. I translate between executives and engineers and set the standards that make AI adoption stick.",
     "summaryLabel": "Who I am"
   },
   "contact": {
@@ -44,49 +44,52 @@
   },
   "skills": [
     {
-      "category": "AI & Cloud",
+      "category": "Generative AI Strategy",
       "items": [
+        "use-case selection",
+        "build-vs-buy and model selection",
+        "responsible AI governance",
+        "AI adoption across engineering teams"
+      ]
+    },
+    {
+      "category": "AI Agents",
+      "items": [
+        "multi-agent systems",
         "Amazon Bedrock AgentCore",
         "Strands Agents",
-        "Multi-Agent Systems",
-        "Claude (Claude Code, Claude Design, Claude in Chrome)",
-        "MCP (incl. Atlassian MCP)",
-        "Foundation Models (Claude, Amazon Nova, Grok)",
-        "Model Testing & Selection",
-        "Prompt Engineering",
-        "Agent Tool Integration",
-        "LLM Evals",
-        "AI Observability (CloudWatch Traces, AgentCore Observability)",
-        "Vector Databases (pgvector)",
-        "Amazon Bedrock Guardrails",
-        "RAG",
-        "PII Redaction",
-        "Responsible AI Governance",
-        "GitHub Copilot",
-        "AWS CDK",
-        "AWS (Lambda, AppSync, S3, DynamoDB, RDS/MySQL, SQS/SNS, Cognito, CloudWatch, VPC, IAM)",
-        "Google Cloud Platform"
+        "Model Context Protocol (MCP)",
+        "Retrieval-Augmented Generation (RAG)"
+      ]
+    },
+    {
+      "category": "AI in Production",
+      "items": [
+        "LLM evaluations (LLM-as-judge)",
+        "observability",
+        "guardrails",
+        "human-in-the-loop review",
+        "token cost tracking"
+      ]
+    },
+    {
+      "category": "AI Across the SDLC",
+      "items": [
+        "Claude Design to design",
+        "Claude Code to plan and build",
+        "Atlassian MCP to track work in Jira",
+        "Claude in Chrome to test"
       ]
     },
     {
       "category": "Engineering",
       "items": [
-        "React",
-        "Next.js",
-        "TypeScript",
-        "Node.js",
         "Python",
-        "pytest",
-        "Java",
-        "Spring Boot",
-        "Swift (iOS)",
-        "GraphQL",
-        "REST APIs",
-        "CI/CD (GitHub Actions)",
-        "Playwright",
-        "axe Accessibility Testing",
-        "Docker",
-        "Kubernetes"
+        "TypeScript",
+        "React",
+        "Node.js",
+        "AWS (Lambda, AppSync, DynamoDB, S3)",
+        "CI/CD"
       ]
     },
     {
@@ -106,16 +109,6 @@
       ]
     },
     {
-      "category": "Design",
-      "items": [
-        "Figma",
-        "Design Systems",
-        "WCAG 2.1 Accessibility",
-        "UX Research",
-        "Prototyping"
-      ]
-    },
-    {
       "category": "Industries",
       "items": [
         "Government Modernization",
@@ -123,6 +116,16 @@
         "Medicaid & ACA",
         "Criminal Justice",
         "Grants Management"
+      ]
+    },
+    {
+      "category": "Design",
+      "items": [
+        "Figma",
+        "Design Systems",
+        "WCAG 2.1 Accessibility",
+        "UX Research",
+        "Prototyping"
       ]
     }
   ],
@@ -199,21 +202,22 @@
       "id": "pcg",
       "title": "Director of Software Engineering",
       "organization": "Public Consulting Group",
-      "lead": "Accountable for the design, development, and delivery of AI-enabled platforms across multiple programs.",
+      "lead": "Hands-on technical lead, accountable for the design, development, and delivery of AI-enabled platforms across multiple programs.",
       "bullets": [
+        { "id": "pcg-ai-prod", "text": "Built the proof of concept for an AI document-review agent myself in Python, then led it to production on Amazon Bedrock AgentCore." },
+        { "id": "pcg-claude-workflow", "text": "Led the integration of Claude across our entire software development lifecycle: set the standards, configured the tooling, and rolled it out to the team. Features that traditionally took one to two months can now be completed in as little as one two-week sprint." },
+        { "id": "pcg-multi-agent", "text": "Architected a secure multi-agent AI system on Amazon Bedrock AgentCore and worked hands-on with the team to build it, using Strands Agents, MCP tools, and Bedrock Guardrails." },
+        { "id": "pcg-evals", "text": "Designed the LLM-as-judge evaluation our model decisions depend on: a baseline question bank with expected answers, scored by a judge model and rerun on every prompt change and new model release." },
+        { "id": "pcg-rag", "text": "Delivered secure RAG on Amazon Bedrock with citations and layered guardrails, cutting week-long document review to hours while analysts keep the final call." },
+        { "id": "pcg-monitoring", "text": "Established monitoring that keeps AI costs under control: designed a console tracking token usage by process, response times, and traces, used to troubleshoot and improve agents." },
+        { "id": "pcg-coding-agents", "text": "Lead adoption and governance of AI coding agents: coding standards they must follow, adherence to Figma designs and the design system, and AI-powered pull request reviews with a person making the final call." },
+        { "id": "pcg-rai-governance", "text": "Established the responsible-AI governance that lets teams move fast and stay compliant.", "fullOnly": true },
         { "id": "pcg-vision", "text": "Set technical vision and architecture with senior leaders and customers, turning goals into a delivery roadmap." },
         { "id": "pcg-ddi-40m", "text": "Lead delivery of a $40M DDI program on AWS as prime contractor and the customer’s technical lead, with up to 30+ people across front-end, back-end, test, UX/UI design, and business analysis, including an offshore subcontractor development team." },
-        { "id": "pcg-claude-workflow", "text": "Introduced an end-to-end AI delivery workflow across the full lifecycle: Claude Design for design, Claude Code to plan, architect, and build, Jira through the Atlassian MCP to track the work, and Claude in Chrome to test. It cut a planned 12 to 18 month modernization estimate to three months or less." },
-        { "id": "pcg-multi-agent", "text": "Shape the architecture of a secure multi-agent AI system on Amazon Bedrock AgentCore and Bedrock Guardrails, and write agents myself with Strands Agents." },
-        { "id": "pcg-rag", "text": "Delivered secure RAG on Amazon Bedrock with citations, layered guardrails, and zero PII or IP exposure, cutting week-long document review to hours while analysts keep the final call." },
-        { "id": "pcg-evals", "text": "Established evals for AI in production, writing Python: baseline question sets to compare foundation models (Claude, Amazon Nova, Grok), run manually and by an AI agent." },
-        { "id": "pcg-monitoring", "text": "Delivered an internal monitoring console, writing Python, that brings together traces (CloudWatch, AgentCore observability), response times, and token usage to estimate cost." },
-        { "id": "pcg-coding-agents", "text": "Lead adoption and governance of AI coding agents: coding standards they must follow, adherence to Figma designs and the design system, and AI-powered pull request reviews with a person making the final call." },
-        { "id": "pcg-eng-standards", "text": "Define engineering standards for quality, testing, and CI/CD across teams, and hold teams accountable to delivery and quality metrics.", "fullOnly": true },
-        { "id": "pcg-rai-governance", "text": "Established the responsible-AI governance that lets teams move fast and stay compliant.", "fullOnly": true },
         { "id": "pcg-team", "text": "Built the team: personally interviewed nearly all of its 30+ members using a technical exercise and code walkthrough I created, then set goals and mentored engineers and team leads." },
         { "id": "pcg-budget", "text": "Manage program budget and staffing, including scaling a 30+ team down to a small team as the program moved toward handoff, and take part in build-versus-buy decisions." },
-        { "id": "pcg-multi-tenant", "text": "Lead a multi-tenant platform hosting a portfolio of products on shared infrastructure." }
+        { "id": "pcg-eng-standards", "text": "Define engineering standards for quality, testing, and CI/CD across teams, and hold teams accountable to delivery and quality metrics.", "fullOnly": true },
+        { "id": "pcg-multi-tenant", "text": "Lead a multi-tenant platform hosting a portfolio of products on shared infrastructure.", "fullOnly": true }
       ],
       "date": "2022 - Present",
       "link": "",
@@ -246,7 +250,7 @@
         { "id": "unisys-pm-jad", "text": "Ran Joint Application Design (JAD) sessions with customer stakeholders, turning requirements into approved designs." },
         { "id": "unisys-pm-backlog", "text": "Owned the product backlog and release roadmap, sequencing functionality into phased releases based on priorities and dependencies." },
         { "id": "unisys-pm-teams", "text": "Directed onshore and offshore teams across development, test, UX/UI design, and business analysis, about 25 people through their leads, coordinating handoffs across time zones." },
-        { "id": "unisys-pm-scope", "text": "Managed scope, schedule, and release planning to keep Agile delivery predictable." },
+        { "id": "unisys-pm-scope", "text": "Managed scope, schedule, and release planning to keep Agile delivery predictable.", "fullOnly": true },
         { "id": "unisys-pm-design", "text": "Stayed hands-on in design while running the program, leading the move to Figma and building a design system that more than doubled design-team output with WCAG compliance built in." },
         { "id": "unisys-pm-portal", "text": "Led the design and build of the public-facing citizen portal.", "fullOnly": true }
       ],
@@ -296,7 +300,7 @@
         { "id": "unisys-tc-proposals", "text": "Helped write proposals that won $100M+ in work, including the statewide modernization I later returned to deliver." },
         { "id": "unisys-tc-ny", "text": "Moved from test lead into development on New York’s criminal history system of record, building its automated regression suites." },
         { "id": "unisys-tc-ca", "text": "Became test manager on California’s largest county welfare system and led implementation of its Affordable Care Act changes." },
-        { "id": "unisys-tc-tools", "text": "Built internal tools that cut daily tasks from hours to minutes." }
+        { "id": "unisys-tc-tools", "text": "Built internal tools that cut daily tasks from hours to minutes.", "fullOnly": true }
       ],
       "date": "2009 - 2016",
       "link": "",

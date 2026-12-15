@@ -44,7 +44,6 @@
   "skills": {
     "AI Agents": [
       "Agent Tool Integration",
-      "Prompt Engineering",
       "Vector Databases (pgvector)",
       "Foundation Models (Claude, Amazon Nova, Grok)"
     ],
@@ -66,7 +65,6 @@
       "pytest",
       "Playwright",
       "axe Accessibility Testing",
-      "Docker",
       "Kubernetes",
       "AWS CDK",
       "Google Cloud Platform"

@@ -59,7 +59,8 @@
         "Amazon Bedrock AgentCore",
         "Strands Agents",
         "Model Context Protocol (MCP)",
-        "Retrieval-Augmented Generation (RAG)"
+        "Retrieval-Augmented Generation (RAG)",
+        "Vector Databases (pgvector)"
       ]
     },
     {
@@ -69,7 +70,8 @@
         "observability",
         "guardrails",
         "human-in-the-loop review",
-        "token cost tracking"
+        "token cost tracking",
+        "prompt engineering"
       ]
     },
     {
@@ -88,6 +90,7 @@
         "TypeScript",
         "React",
         "Node.js",
+        "REST APIs",
         "AWS (Lambda, AppSync, DynamoDB, S3)",
         "CI/CD"
       ]

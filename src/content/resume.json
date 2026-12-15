@@ -92,6 +92,7 @@
         "Node.js",
         "REST APIs",
         "AWS (Lambda, AppSync, DynamoDB, S3)",
+        "infrastructure as code (AWS CDK)",
         "CI/CD"
       ]
     },
@@ -207,11 +208,11 @@
       "organization": "Public Consulting Group",
       "lead": "Hands-on technical lead, accountable for the design, development, and delivery of AI-enabled platforms across multiple programs.",
       "bullets": [
-        { "id": "pcg-ai-prod", "text": "Built the proof of concept for an AI document-review agent myself in Python, then led it to production on Amazon Bedrock AgentCore." },
+        { "id": "pcg-ai-prod", "text": "Built the proof of concept for an AI document-review agent myself in Python, then led it to production on Amazon Bedrock AgentCore, cutting week-long document review to hours." },
         { "id": "pcg-claude-workflow", "text": "Led the integration of Claude across our entire software development lifecycle: set the standards, configured the tooling, and rolled it out to the team. Features that traditionally took one to two months can now be completed in as little as one two-week sprint." },
         { "id": "pcg-multi-agent", "text": "Architected a secure multi-agent AI system on Amazon Bedrock AgentCore and worked hands-on with the team to build it, using Strands Agents, MCP tools, and Bedrock Guardrails." },
         { "id": "pcg-evals", "text": "Designed the LLM-as-judge evaluation our model decisions depend on: a baseline question bank with expected answers, scored by a judge model and rerun on every prompt change and new model release." },
-        { "id": "pcg-rag", "text": "Delivered secure RAG on Amazon Bedrock with citations and layered guardrails, cutting week-long document review to hours while analysts keep the final call." },
+        { "id": "pcg-rag", "text": "Delivered secure RAG on Amazon Bedrock with citations and layered guardrails, grounding reviews in company standards while analysts keep the final call." },
         { "id": "pcg-monitoring", "text": "Established monitoring that keeps AI costs under control: designed a console tracking token usage by process, response times, and traces, used to troubleshoot and improve agents." },
         { "id": "pcg-coding-agents", "text": "Lead adoption and governance of AI coding agents: coding standards they must follow, adherence to Figma designs and the design system, and AI-powered pull request reviews with a person making the final call." },
         { "id": "pcg-rai-governance", "text": "Established the responsible-AI governance that lets teams move fast and stay compliant.", "fullOnly": true },

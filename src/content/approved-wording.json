@@ -22,7 +22,9 @@
     "std-claude-steps": "I start in Claude Design, use Claude Code to plan and architect each change, whether it’s a new feature or a fix, then kick off the build in Claude Code.",
     "std-jira-chrome": "We track everything in Jira through the Atlassian MCP, and I test what ships with Claude in Chrome.",
     "std-agentcore-team": "Today my team is building a secure multi-agent system on Amazon Bedrock AgentCore, and I write agents myself with Strands Agents.",
-    "std-translate": "I translate between executives and engineers, set the standards that make AI adoption stick, and stay hands-on: I make the technical calls and review the work myself."
+    "std-translate": "I translate between executives and engineers, set the standards that make AI adoption stick, and stay hands-on: I make the technical calls and review the work myself.",
+    "trusted-advisor": "For most of my career I’ve been the trusted technical advisor to executives, from discovery through go-live.",
+    "trusted-advisor-gov": "For most of my career I’ve been the trusted technical advisor to state government executives, from discovery through go-live."
   },
   "bullets": {},
   "phrasing": {
@@ -31,7 +33,8 @@
     ],
     "multi-agent systems": [
       "multi-agent systems and agent orchestration",
-      "AI agents and multi-agent orchestration"
+      "AI agents and multi-agent orchestration",
+      "agentic AI and multi-agent systems"
     ],
     "observability": [
       "LLM observability"
@@ -65,8 +68,6 @@
       "pytest",
       "Playwright",
       "axe Accessibility Testing",
-      "Kubernetes",
-      "AWS CDK",
       "Google Cloud Platform"
     ]
   }

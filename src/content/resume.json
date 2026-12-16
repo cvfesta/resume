@@ -68,7 +68,7 @@
       "items": [
         "LLM evaluations (LLM-as-judge)",
         "observability",
-        "guardrails",
+        "Bedrock Guardrails (prompt injection protection)",
         "human-in-the-loop review",
         "token cost tracking",
         "prompt engineering"
